@@ -11,3 +11,4 @@ I enjoy exploring different areas of cybersecurity, understanding how systems wo
 I regularly practice my cybersecurity skills through hands-on challenges on TryHackMe. Currently, I'm also building my own SOC home lab, focusing on infrastructure setup, SIEM configuration, and security monitoring.
 
 [![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/Kyjama)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kamil-jamroz-795602334/)
