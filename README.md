@@ -3,7 +3,7 @@
 [![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/Kyjama)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kamil-jamroz-795602334/)
 
-### 🛡️ Cybersecurity Enthusiast | Aspiring SOC Analyst
+### IT Specialist | MSc Student in Computer Science | Cybersecurity Enthusiast
 
 I'm Kamil, and I'm passionate about cybersecurity, with a particular interest in defensive security and SOC operations.
 
