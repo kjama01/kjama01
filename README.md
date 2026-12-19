@@ -47,3 +47,17 @@ The project covers:
 - Centralized domain controller monitoring with Splunk SIEM
 - Active Directory security scenarios and threat detection using SPL
 
+### [Cloud Administration Lab](https://github.com/kjama01/cloud-administration-lab)
+
+**Status:** In Progress
+
+A hands-on cloud administration lab focused on identity management, endpoint administration, and cloud infrastructure.
+
+The planned scope includes:
+
+- Microsoft Entra ID administration
+- Identity and access management
+- Microsoft Intune and endpoint management
+- Microsoft Azure infrastructure administration
+- Google Workspace administration
+- Cloud security and audit log analysis
